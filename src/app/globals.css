@@ -1,0 +1,81 @@
+@import "tailwindcss";
+
+@theme {
+  --color-red: #CB4B5B;
+  --color-navy: #3657D6;
+  --color-teal: #0F9D8A;
+  --color-ink: #162033;
+  --color-ink2: #4B5875;
+  --color-ink3: #7D88A3;
+  --color-border: #E6EBF3;
+  --color-bg: #FFFFFF;
+  --color-light: #F6F8FC;
+  --color-cream: #F3F6FB;
+
+  --font-serif: 'Avenir Next', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: 'SFMono-Regular', 'Menlo', 'Consolas', 'Courier New', monospace;
+  --font-sans: 'Avenir Next', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+html,
+body {
+  -webkit-font-smoothing: antialiased;
+  background: #F3F6FB;
+  color: #162033;
+}
+
+::-webkit-scrollbar {
+  width: 5px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #E0E0E0;
+}
+
+button {
+  outline: none;
+}
+
+input,
+textarea,
+select {
+  border-radius: 12px;
+}
+
+@keyframes blink {
+
+  0%,
+  100% {
+    opacity: 0.2;
+  }
+
+  50% {
+    opacity: 0.85;
+  }
+}
+
+.animate-blink {
+  animation: blink 1.2s ease-in-out infinite;
+}
+
+@keyframes demo-bounce {
+
+  0%,
+  100% {
+    transform: translateY(0);
+    box-shadow: 0 4px 16px rgba(54, 87, 214, 0.12);
+  }
+
+  50% {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 22px rgba(54, 87, 214, 0.18);
+  }
+}
+
+.animate-demo-bounce {
+  animation: demo-bounce 1.8s ease-in-out infinite;
+}
